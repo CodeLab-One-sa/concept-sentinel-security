@@ -36,12 +36,6 @@ export default function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto px-5 lg:px-8 w-full py-24 lg:py-32">
         <div className="max-w-[600px]">
 
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 border border-alarm/30 bg-alarm/[0.07] text-alarm text-xs font-semibold px-3.5 py-1.5 rounded-full mb-8">
-            <span className="w-1.5 h-1.5 rounded-full bg-alarm animate-blink" />
-            PSIRA Registered, Johannesburg
-          </div>
-
           {/* H1 */}
           <h1 className="text-[3.2rem] md:text-[4.5rem] lg:text-[5.2rem] font-black leading-[0.93] tracking-tighter text-white mb-7 text-balance">
             Your first line<br />
