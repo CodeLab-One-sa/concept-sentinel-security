@@ -47,7 +47,7 @@ export const SERVICES = [
     id: "electric-fencing",
     icon: "zap",
     title: "Electric Fencing & Alarms",
-    description: "Supply, installation and maintenance of electric perimeter fencing, alarm systems, and intercom infrastructure — all monitored by our control room.",
+    description: "Supply, installation and maintenance of electric perimeter fencing, alarm systems, and intercom infrastructure, all monitored by our control room.",
     features: ["Energizer installation", "Intruder alarm systems", "Intercom & access gates", "Regular maintenance", "Full insurance compliance"],
   },
   {
@@ -164,7 +164,7 @@ export const FAQS = [
   },
   {
     q: "What happens if my alarm goes off accidentally?",
-    a: "We make contact with you immediately via phone or WhatsApp before dispatching — unless the account is flagged for silent response. False alarms in the first three months of a new installation are reviewed at no charge. Repeat false alarms from a faulty system are flagged and we can arrange a service visit.",
+    a: "We make contact with you immediately via phone or WhatsApp before dispatching, unless the account is flagged for silent response. False alarms in the first three months of a new installation are reviewed at no charge. Repeat false alarms from a faulty system are flagged and we can arrange a service visit.",
   },
   {
     q: "Do I need to own my own alarm system?",

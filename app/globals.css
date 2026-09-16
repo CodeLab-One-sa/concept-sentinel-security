@@ -7,7 +7,6 @@
 }
 
 * { box-sizing: border-box; }
-
 html { scroll-behavior: smooth; }
 
 body {
@@ -15,16 +14,31 @@ body {
   color: rgba(255,255,255,0.88);
   font-family: var(--font-inter);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
-/* Custom scrollbar */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: #0B0E18; }
 ::-webkit-scrollbar-thumb { background: #1A2236; border-radius: 3px; }
-
-/* Selection */
-::selection { background: rgba(190,30,30,0.3); }
+::selection { background: rgba(190,30,30,0.28); }
 
 @layer utilities {
   .text-balance { text-wrap: balance; }
+}
+
+/* Hero image fade mask */
+.hero-img-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.2) 20%, rgba(0,0,0,0.85) 55%, black 100%);
+  mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.2) 20%, rgba(0,0,0,0.85) 55%, black 100%);
+}
+
+/* Subtle scan line effect for dispatch board */
+.scan-lines {
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(168,186,212,0.015) 2px,
+    rgba(168,186,212,0.015) 4px
+  );
 }

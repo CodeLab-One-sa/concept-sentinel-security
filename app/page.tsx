@@ -1,5 +1,6 @@
 import Nav from "@/components/nav";
 import Hero from "@/components/hero";
+import Dispatch from "@/components/dispatch";
 import Credentials from "@/components/credentials";
 import Services from "@/components/services";
 import Coverage from "@/components/coverage";
@@ -16,6 +17,7 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
+        <Dispatch />
         <Credentials />
         <Services />
         <Coverage />

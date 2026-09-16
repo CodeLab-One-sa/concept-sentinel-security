@@ -1,38 +1,41 @@
 import { Star } from "lucide-react";
+import AnimateIn from "./animate-in";
 import { TESTIMONIALS } from "@/lib/content";
 
 export default function Testimonials() {
   return (
-    <section className="py-24 bg-void">
+    <section className="py-28 bg-void">
       <div className="max-w-7xl mx-auto px-5 lg:px-8">
-        <div className="mb-14">
-          <p className="text-alarm text-sm font-semibold mb-3">From our clients</p>
-          <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white text-balance">
+        <AnimateIn className="mb-14">
+          <p className="text-alarm text-sm font-semibold mb-3">Client feedback</p>
+          <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white text-balance leading-tight">
             What they say about<br />having Sentinel on call.
           </h2>
-        </div>
+        </AnimateIn>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          {TESTIMONIALS.map(t => (
-            <div key={t.name} className="bg-steel border border-border rounded-xl p-7 flex flex-col">
-              <div className="flex gap-0.5 mb-5">
-                {Array.from({ length: t.rating }).map((_, i) => (
-                  <Star key={i} className="w-4 h-4 text-alarm fill-alarm" />
-                ))}
-              </div>
-              <p className="text-white/70 text-sm leading-relaxed flex-1 mb-6">
-                &ldquo;{t.content}&rdquo;
-              </p>
-              <div className="flex items-center gap-3 pt-5 border-t border-border">
-                <div className="w-9 h-9 rounded-full bg-alarm/15 border border-alarm/25 flex items-center justify-center text-alarm text-xs font-black">
-                  {t.name.split(" ").map(n => n[0]).join("")}
+          {TESTIMONIALS.map((t, i) => (
+            <AnimateIn key={t.name} delay={i * 70}>
+              <div className="bg-steel border border-white/[0.07] rounded-2xl p-7 flex flex-col h-full hover:border-white/[0.12] transition-all duration-300 hover:-translate-y-0.5">
+                <div className="flex gap-0.5 mb-5">
+                  {Array.from({ length: t.rating }).map((_, j) => (
+                    <Star key={j} className="w-3.5 h-3.5 text-alarm fill-alarm" />
+                  ))}
                 </div>
-                <div>
-                  <p className="text-sm font-semibold text-white">{t.name}</p>
-                  <p className="text-xs text-muted">{t.role} &middot; {t.area}</p>
+                <p className="text-white/65 text-[14px] leading-relaxed flex-1 mb-6 italic">
+                  &ldquo;{t.content}&rdquo;
+                </p>
+                <div className="flex items-center gap-3 pt-5 border-t border-white/[0.06]">
+                  <div className="w-9 h-9 rounded-full bg-alarm/12 border border-alarm/20 flex items-center justify-center text-alarm text-[11px] font-black shrink-0">
+                    {t.name.split(" ").map(n => n[0]).join("")}
+                  </div>
+                  <div>
+                    <p className="text-[13px] font-semibold text-white">{t.name}</p>
+                    <p className="text-[11px] text-muted">{t.role}, {t.area}</p>
+                  </div>
                 </div>
               </div>
-            </div>
+            </AnimateIn>
           ))}
         </div>
       </div>
